@@ -2,6 +2,8 @@
 
 <!-- AI Agents Listing badge, AMA-10884 (2026-11-12). Listing is claimed; the claim code is no longer needed. -->
 [![Featured on AI Agents Listing](https://aiagentslisting.com/mcp-14/badge.svg)](https://aiagentslisting.com/mcp/mcp-14)
+<!-- Glama score badge, AMA-11968 (2026-12-02). -->
+[![Amaltash Calculators MCP connector](https://glama.ai/mcp/connectors/com.amaltash/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.amaltash/calculators)
 
 ![Pick a calculator, ask a money question, and get a chart you can change](media/calculators.gif)
 
@@ -29,6 +31,10 @@ Prefer one shell command? This adds the same server without the plugin:
 ```bash
 claude mcp add --transport http amaltash-calculators https://tools.amaltash.com/mcp
 ```
+
+Step-by-step setup for Claude, Claude Code and other MCP apps:
+[MCP server setup guide](https://amaltash-hq.github.io/mcp/).
+Every calculator, with examples: [calculators page](https://amaltash-hq.github.io/calculators/).
 
 ## What you can ask
 
