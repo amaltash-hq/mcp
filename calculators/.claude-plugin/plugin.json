@@ -1,8 +1,8 @@
 {
   "name": "calculators",
   "displayName": "Amaltash Investment & Retirement Calculators",
-  "version": "0.4.0",
-  "description": "Free compound interest, investment, retirement, CD, S&P 500 and DCA calculators in your chat, with charts you can change. No sign-in.",
+  "version": "0.4.1",
+  "description": "Compound interest, CD, retirement, 401(k), Roth IRA, RMD and amortization calculators. Ask a money question in plain words. Get the math, a chart and a link to the same calculator.",
   "author": {
     "name": "Amaltash Advisors LLC",
     "url": "https://amaltash.com"
@@ -10,12 +10,20 @@
   "license": "MIT",
   "homepage": "https://amaltash.com/mcp/calculators",
   "privacyPolicyUrl": "https://amaltash.com/policies/privacy#calculators-connector",
+  "termsOfServiceUrl": "https://amaltash.com/policies/terms",
+  "supportUrl": "https://amaltash.com/contact",
+  "documentationUrl": "https://amaltash.com/mcp/calculators",
   "repository": "https://github.com/amaltash-hq/mcp",
   "keywords": [
     "calculators",
     "compound-interest",
-    "investment",
     "retirement",
+    "401k",
+    "roth-ira",
+    "rmd",
+    "amortization",
+    "cd",
+    "investment",
     "savings",
     "net-worth",
     "dca",
