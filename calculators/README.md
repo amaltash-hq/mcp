@@ -19,7 +19,9 @@ years?"* See [what you can ask](../README.md#what-you-can-ask) and the
 
 ## Good to know
 
-Results are for education only. They are not investment advice or a promise of
-future results. Projections are hypothetical. You can lose money.
+Results are for education only. They are not professional tax, investment or
+legal advice, and not a promise of future results. Tax answers, like capital
+gains tax and RMDs, are rough guides. Ask a tax pro about your own taxes.
+Projections are hypothetical. You can lose money.
 
 Published by [Amaltash Advisors LLC](https://amaltash.com).
