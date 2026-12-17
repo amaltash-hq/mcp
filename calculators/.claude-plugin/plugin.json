@@ -1,7 +1,7 @@
 {
   "name": "calculators",
   "displayName": "Amaltash Investment & Retirement Calculators",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "icon": "./.claude-plugin/icon.png",
   "description": "Compound interest, CD, retirement, 401(k), Roth IRA, RMD and amortization calculators. Ask a money question in plain words. Get the math, a chart and a link to the same calculator. Not professional tax, investment or legal advice.",
   "author": {

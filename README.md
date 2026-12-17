@@ -72,7 +72,7 @@ money. Withdrawals happen only in your Amaltash dashboard.
 ```
 
 Then run `/mcp`, pick **amaltash**, and choose **Authenticate**. Approve access
-in the browser that opens. See the [trading guide](trading/README.md) for
+in the browser that opens. See the [trading setup guide](docs/trading-setup.md) for
 headless setup and more.
 
 ## Good to know
