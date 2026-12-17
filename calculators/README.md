@@ -3,19 +3,17 @@
 Free compound interest, investment, retirement, CD, S&P 500 and DCA calculators
 in your chat, with charts you can change. No account. No sign-in.
 
-This plugin adds one server, **amaltash-calculators**, at
-`https://tools.amaltash.com/mcp`. It is public and read-only.
+This plugin adds one server, **amaltash-calculators**. It is public and
+read-only. Nothing runs on your computer.
 
-## Install
+## How to use it
 
-```
-/plugin marketplace add amaltash-hq/mcp
-/plugin install calculators@amaltash
-```
+Ask Claude a money question, like *"What could $500 a month grow to in 30
+years?"* Claude picks a calculator, does the math and shows a chart. Each
+answer has a link to the same calculator, so you can change the numbers.
 
-Then ask Claude a money question, like *"What could $500 a month grow to in 30
-years?"* See [what you can ask](../README.md#what-you-can-ask) and the
-[docs](https://amaltash.com/mcp/calculators).
+Install steps and a list of what you can ask are in the main guide at the top
+of this repository.
 
 ## Good to know
 
@@ -24,4 +22,4 @@ legal advice, and not a promise of future results. Tax answers, like capital
 gains tax and RMDs, are rough guides. Ask a tax pro about your own taxes.
 Projections are hypothetical. You can lose money.
 
-Published by [Amaltash Advisors LLC](https://amaltash.com).
+Published by Amaltash Advisors LLC.
