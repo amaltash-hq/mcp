@@ -1,11 +1,11 @@
 {
   "name": "trading",
   "displayName": "Amaltash Trading",
-  "version": "0.4.1",
-  "icon": "./icon.png",
-  "description": "Trade on Amaltash from Claude via the hosted Amaltash MCP server: create/backtest/fine-tune/deploy strategies, provision a $25K paper account, finish KYC, connect banks via Plaid, deposit from a linked bank, and check balances. It can never withdraw money; withdrawals happen only in your Amaltash dashboard. Connect in one click with OAuth — no token to copy.",
+  "version": "0.4.2",
+  "icon": "./.claude-plugin/icon.png",
+  "description": "Trade on Amaltash from Claude via the hosted Amaltash MCP server: create/backtest/fine-tune/deploy strategies, provision a $25K paper account, finish KYC, connect banks via Plaid, deposit from a linked bank, and check balances. It can never withdraw money; withdrawals happen only in your Amaltash dashboard. Connect in one click with OAuth — no token to copy. Not professional investment, tax or legal advice.",
   "author": {
-    "name": "Amaltash",
+    "name": "Amaltash Advisors LLC",
     "url": "https://amaltash.com"
   },
   "license": "MIT",

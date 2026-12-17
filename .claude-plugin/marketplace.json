@@ -9,12 +9,12 @@
     {
       "name": "calculators",
       "source": "./calculators",
-      "description": "Free compound interest, investment, retirement, CD, S&P 500 and DCA calculators in your chat, with charts you can change. No sign-in."
+      "description": "Free compound interest, investment, retirement, CD, S&P 500 and DCA calculators in your chat, with charts you can change. No sign-in. Not professional tax, investment or legal advice."
     },
     {
       "name": "trading",
       "source": "./trading",
-      "description": "Trade on Amaltash from Claude: connect in one click with OAuth, then create/backtest/fine-tune/deploy strategies, provision a $25K paper account, finish KYC, connect banks via Plaid, deposit from a linked bank, and check balances via the Amaltash MCP server. It can never withdraw money."
+      "description": "Trade on Amaltash from Claude: connect in one click with OAuth, then create/backtest/fine-tune/deploy strategies, provision a $25K paper account, finish KYC, connect banks via Plaid, deposit from a linked bank, and check balances via the Amaltash MCP server. It can never withdraw money. Not professional investment, tax or legal advice."
     }
   ]
 }

@@ -78,3 +78,11 @@ The minted token rides the same security model as everything else — revoke it
 from **Settings → Security → Claude connector**, or `/mcp` → Clear
 authentication. (Headless setups send a personal `amat_…` token as a Bearer
 header instead.)
+
+## Good to know
+
+This plugin is a tool, not professional investment, tax or legal advice.
+Backtests and paper trades use past or simulated prices. They do not
+predict future results. You can lose money. Ask a tax pro about your own taxes.
+
+Published by [Amaltash Advisors LLC](https://amaltash.com).
