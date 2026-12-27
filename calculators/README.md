@@ -1,5 +1,7 @@
 # Amaltash Investment & Retirement Calculators
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-amaltash-hq-mcp-dee97c99/badge.svg)](https://www.tensorblock.co/mcp/servers/github-amaltash-hq-mcp-dee97c99)
+
 Free compound interest, investment, retirement, CD, S&P 500 and DCA calculators
 in your chat, with charts you can change. No account. No sign-in.
 
